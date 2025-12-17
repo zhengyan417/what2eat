@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+venv/
+env/
+ENV/ 
+.venv/
+.python-version
+
+*.so
+.Python
+
+# 日志
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# dotenv
+.env
+.env.local
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
